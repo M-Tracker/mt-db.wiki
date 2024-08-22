@@ -8,6 +8,44 @@ This document explains the possible responses for the `/api/auth/register` and `
 - **Request Type**: POST
 - **Description**: Registers a new user in the system.
 
+# Input
+```json
+{
+  "username": "newuser",
+  "email": "newuser@example.com",
+  "password": "password123",
+  "firstName": "New",
+  "lastName": "User"
+}
+
+```
+
+The response sent is of the form 'ResponseEntity<AuthResponseDto>(authResponse, HttpStatus.OK)'
+
+## User Registered Successfully
+
+#Output
+```json
+{
+  "jwt": "<JWT_TOKEN>",
+  "message": "User Successfully Created",
+  "httpStatus": "200"
+}
+```
+HTTP Status: 200 OK
+
+##User Registration Failed
+
+#Output
+```json
+{
+  "jwt": "",
+  "message": "Eithor username or email already exists",
+  "httpStatus": "400"
+}
+```
+HTTP Status: 400 BAD_REQUEST
+
 ### 2. `/api/auth/login`
 - **Request Type**: POST
 - **Description**: Authenticates an existing user and returns a JWT token.
