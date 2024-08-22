@@ -8,7 +8,7 @@ This document explains the possible responses for the `/api/auth/register` and `
 - **Request Type**: POST
 - **Description**: Registers a new user in the system.
 
-# Input
+##### Input
 ```json
 {
   "username": "newuser",
@@ -22,9 +22,9 @@ This document explains the possible responses for the `/api/auth/register` and `
 
 The response sent is of the form 'ResponseEntity<AuthResponseDto>(authResponse, HttpStatus.OK)'
 
-## User Registered Successfully
+#### User Registered Successfully
 
-#Output
+##### Output
 ```json
 {
   "jwt": "<JWT_TOKEN>",
@@ -34,9 +34,9 @@ The response sent is of the form 'ResponseEntity<AuthResponseDto>(authResponse, 
 ```
 HTTP Status: 200 OK
 
-##User Registration Failed
+#### User Registration Failed
 
-#Output
+##### Output
 ```json
 {
   "jwt": "",
