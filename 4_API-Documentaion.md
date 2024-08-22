@@ -28,28 +28,6 @@ graph TD;
     D1 --> E1[Response: User logged in successfully]
 ```
 
-Checking the mermaid here
-
-
-```mermaid
-graph TD
-
-A[User Sends Request] --> B{Endpoint}
-B --> C[Register: /api/auth/register]
-B --> D[Login: /api/auth/login]
-
-C --> E{Username or Email Already Exists?}
-E -- No --> F[Create New User]
-F --> G[Generate JWT Token]
-G --> H[Response: "User Successfully Created", HTTP 200]
-E -- Yes --> I[Response: "Username or Email Already Exists", HTTP 400]
-
-D --> J{Username and Password Correct?}
-J -- Yes --> K[Generate JWT Token]
-K --> L[Response: "User logged in Successfully", HTTP 200]
-J -- No --> M[Response: "Username or Password Not Correct", HTTP 400]
-```
-
 Endpoints: List all the API endpoints with descriptions, request/response formats, and example requests.
 
 Error Handling: Document the error codes and messages returned by the API.
